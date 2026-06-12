@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Money Transfer App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Money Transfer System</h1>
+
+    <!-- Login Section -->
+    <div class="card">
+        <h2>Login</h2>
+
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+        <p id="loginMsg"></p>
+    </div>
+
+    <!-- Balance Section -->
+    <div class="card">
+        <h2>Account Balance</h2>
+
+        <h3 id="balance">₹5000</h3>
+
+        <button onclick="checkBalance()">
+            Check Balance
+        </button>
+    </div>
+
+    <!-- Transfer Section -->
+    <div class="card">
+        <h2>Transfer Money</h2>
+
+        <input type="text"
+               id="receiver"
+               placeholder="Receiver Account">
+
+        <input type="number"
+               id="amount"
+               placeholder="Amount">
+
+        <button onclick="transferMoney()">
+            Transfer
+        </button>
+
+        <p id="transferMsg"></p>
+    </div>
+
+    <!-- Transaction History -->
+    <div class="card">
+        <h2>Transaction History</h2>
+
+        <ul id="history"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
